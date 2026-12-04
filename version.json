@@ -1,10 +1,10 @@
 {
-    "size":  21955584,
+    "size":  21953536,
     "version":  "1.4.1-02",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
     "changelog_title":  "Nerest 1.4.1-02",
     "changelog":  "Bugfixes",
-    "sha256":  "55d71f108cce7be862c65de99ee3a5785307669b80139d5b8b6ac61268575c44"
+    "sha256":  "91547b8c728321aa8b7ec97c70d0163696d1a16d9d9c33c5b7d6077ae8c08228"
 }
