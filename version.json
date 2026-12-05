@@ -1,10 +1,10 @@
 ﻿{
     "size":  22369280,
-    "version":  "1.4.1-05",
+    "version":  "1.4.1-06",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-05",
-    "changelog":  "Exhi Packet idle pose + double-click swing restart fix",
-    "sha256":  "287bce9b215c9f6e591e7e91c04c21df4357b4080598aabe2353ca527693ae5d"
+    "changelog_title":  "Nerest 1.4.1-06",
+    "changelog":  "Exhi Packet blocking position + swing animation",
+    "sha256":  "3933ee9f11279827cea1e9c2b953053a43f98567af190c62e7e5863e5cdfac5f"
 }
