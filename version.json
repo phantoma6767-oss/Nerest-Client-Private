@@ -1,10 +1,10 @@
 ﻿{
     "size":  22369280,
-    "version":  "1.4.1-04",
+    "version":  "1.4.1-05",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-04",
-    "changelog":  "Russian LuaGui + editor hotkeys/selection, Exhi blocking fix",
-    "sha256":  "172e99c132d95b9e0f9a424447eb0056b2787d2060d44da15fc702f66acf4584"
+    "changelog_title":  "Nerest 1.4.1-05",
+    "changelog":  "Exhi Packet idle pose + double-click swing restart fix",
+    "sha256":  "287bce9b215c9f6e591e7e91c04c21df4357b4080598aabe2353ca527693ae5d"
 }
