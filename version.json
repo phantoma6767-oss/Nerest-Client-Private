@@ -1,10 +1,10 @@
-{
-    "size":  21987840,
-    "version":  "1.4.1-02",
+﻿{
+    "size":  22360064,
+    "version":  "1.4.1-03",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-02",
-    "changelog":  "Bugfixes",
-    "sha256":  "d3ce2e6bdb11aa1e82a61320544fd58de96266d9894fd9a2f582735ba5eea67f"
+    "changelog_title":  "Nerest 1.4.1-03",
+    "changelog":  "Lua 5.4 Scripts + GUI, IRC Script Sharing, AntiBot Frizmine, Aura Friz speed, Exhi Swing, Crash fixes",
+    "sha256":  "4a051b194741ca6cef759c458ad62ea6e670b33691e3aa17e66901921f325cf1"
 }
