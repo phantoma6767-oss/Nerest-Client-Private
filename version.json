@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22369280,
-    "version":  "1.4.1-06",
+    "size":  22374400,
+    "version":  "1.4.1-07",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-06",
-    "changelog":  "Exhi Packet blocking position + swing animation",
-    "sha256":  "3933ee9f11279827cea1e9c2b953053a43f98567af190c62e7e5863e5cdfac5f"
+    "changelog_title":  "Nerest 1.4.1-07",
+    "changelog":  "IRC NO_PROXY, anti-sniffer \u0026 HMAC-SHA256 signing",
+    "sha256":  "85d83eaa4178bb9e9a4431a8d48098520c3225d3d98c8676cadb5560b5064e1a"
 }
