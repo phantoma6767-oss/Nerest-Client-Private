@@ -1,10 +1,10 @@
 ﻿{
     "size":  22423552,
-    "version":  "1.4.1-09",
+    "version":  "1.4.1-10",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-09",
-    "changelog":  "KillEffects max 35m range & void fall crash fix",
-    "sha256":  "45c3a6064dba8ca1e0374b663b59cb399908e1f21d4fad7dde51293ede150456"
+    "changelog_title":  "Nerest 1.4.1-10",
+    "changelog":  "Chunk-loaded guard for KillEffects & JumpCircles Blocks mode",
+    "sha256":  "b33b861b1751693d8e58f6fa4274f3e03c1f9e25abd13ed2bca0df2661bf9ad7"
 }
