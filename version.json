@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22374400,
-    "version":  "1.4.1-07",
+    "size":  22423552,
+    "version":  "1.4.1-08",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-07",
-    "changelog":  "IRC NO_PROXY, anti-sniffer \u0026 HMAC-SHA256 signing",
-    "sha256":  "85d83eaa4178bb9e9a4431a8d48098520c3225d3d98c8676cadb5560b5064e1a"
+    "changelog_title":  "Nerest 1.4.1-08",
+    "changelog":  "KillEffects Frost & Telekinesis, JumpCircles Blocks, MaceHelper friends fix",
+    "sha256":  "9452a28d7e232cc0d6259637b49d0337197b784b2c952afcff4d6ce95a8c8eac"
 }
