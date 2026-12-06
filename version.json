@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22424576,
-    "version":  "1.4.1-11",
+    "size":  22277632,
+    "version":  "1.4.1-12",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-11",
-    "changelog":  "Improved Aura Friz rotation for strafe & non-pattern aim",
-    "sha256":  "5d8070e05423af071e695d04ee3b367f28d695216af6c2f624ffd963481c81bf"
+    "changelog_title":  "Nerest 1.4.1-12",
+    "changelog":  "Crash fixes (removed ShaderHands hooks), Aura Custom overhaul, Hive Boombox, DiscordRPC & RU logs",
+    "sha256":  "b10491966370e4c18ed58c30a72fcffb73e10b4e788eea17c4b20029f5556a8a"
 }
