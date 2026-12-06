@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22277632,
-    "version":  "1.4.1-12",
+    "size":  22279168,
+    "version":  "1.4.1-13",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-12",
-    "changelog":  "Crash fixes (removed ShaderHands hooks), Aura Custom overhaul, Hive Boombox, DiscordRPC & RU logs",
-    "sha256":  "b10491966370e4c18ed58c30a72fcffb73e10b4e788eea17c4b20029f5556a8a"
+    "changelog_title":  "Nerest 1.4.1-13",
+    "changelog":  "Fixed DiscordRPC JSON UTF-8 encoding & Boombox under-feet block placement",
+    "sha256":  "0596695679a45004774422b0de6e22fc21c2030837da6f5eaa5822204d9e3171"
 }
