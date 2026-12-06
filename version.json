@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22423552,
-    "version":  "1.4.1-10",
+    "size":  22424576,
+    "version":  "1.4.1-11",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-10",
-    "changelog":  "Chunk-loaded guard for KillEffects & JumpCircles Blocks mode",
-    "sha256":  "b33b861b1751693d8e58f6fa4274f3e03c1f9e25abd13ed2bca0df2661bf9ad7"
+    "changelog_title":  "Nerest 1.4.1-11",
+    "changelog":  "Improved Aura Friz rotation for strafe & non-pattern aim",
+    "sha256":  "5d8070e05423af071e695d04ee3b367f28d695216af6c2f624ffd963481c81bf"
 }
