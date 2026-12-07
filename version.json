@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22318592,
-    "version":  "1.4.1-14",
+    "size":  22354432,
+    "version":  "1.4.1-15",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-14",
-    "changelog":  "Added Zephyr ToggleSounds pack (zephyr_pop_on / zephyr_pop_off)",
-    "sha256":  "8c0b242eae048a7d252ea7406c0c9847f916bcb6e02262c8661133cdef7a42dd"
+    "changelog_title":  "Nerest 1.4.1-15",
+    "changelog":  "Global performance optimizations (O(1) getModule, ActorUtils tick cache, AntiBot cache, fast ColorUtils/MathUtils, shader/item hook fast-paths) & Spoofer Chunk Radius override",
+    "sha256":  "cf7dd428eab7472dfd842d7de90769024b2fd43784f1e33c300c37334822bc82"
 }
