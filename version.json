@@ -1,10 +1,10 @@
 ﻿{
     "size":  22426112,
-    "version":  "1.4.1-18",
+    "version":  "1.4.1-19",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-18",
-    "changelog":  "Removed Velocity Hive PacketSim, added Velocity Delay mode, and added DropdownGui Search bar + lower description bar",
-    "sha256":  "c53243d5ea7584b621630c2a88e1cc7b7a525693854e6341c477321202279e3d"
+    "changelog_title":  "Nerest 1.4.1-19",
+    "changelog":  "Fixed Velocity Delay crash on hit & moved DropdownGui Search bar below GUI",
+    "sha256":  "3aabeb699bbfff5909fc1f5068955f090dc2845775e43a23821453638a776786"
 }
