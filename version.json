@@ -1,10 +1,10 @@
 ﻿{
     "size":  22427136,
-    "version":  "1.4.1-20",
+    "version":  "1.4.1-21",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-20",
-    "changelog":  "Reworked Hive Velocity to random 250-570ms 5% Delay (removed Jump Reset & options)",
-    "sha256":  "cd00e0c8fb4d98208539622ab77b9e5c497c324fdc519cf797752222e902b8f0"
+    "changelog_title":  "Nerest 1.4.1-21",
+    "changelog":  "Adjusted Hive Velocity random delay range to 150-360ms",
+    "sha256":  "30bbc4c33d61d20b7ea31b689ddc45606c644825585a91aeabb81712545b35fa"
 }
