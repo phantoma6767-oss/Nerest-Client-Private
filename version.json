@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22426112,
-    "version":  "1.4.1-19",
+    "size":  22427136,
+    "version":  "1.4.1-20",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-19",
-    "changelog":  "Fixed Velocity Delay crash on hit & moved DropdownGui Search bar below GUI",
-    "sha256":  "3aabeb699bbfff5909fc1f5068955f090dc2845775e43a23821453638a776786"
+    "changelog_title":  "Nerest 1.4.1-20",
+    "changelog":  "Reworked Hive Velocity to random 250-570ms 5% Delay (removed Jump Reset & options)",
+    "sha256":  "cd00e0c8fb4d98208539622ab77b9e5c497c324fdc519cf797752222e902b8f0"
 }
