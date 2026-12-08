@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22427136,
-    "version":  "1.4.1-21",
+    "size":  22428160,
+    "version":  "1.4.1-22",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-21",
-    "changelog":  "Adjusted Hive Velocity random delay range to 150-360ms",
-    "sha256":  "30bbc4c33d61d20b7ea31b689ddc45606c644825585a91aeabb81712545b35fa"
+    "changelog_title":  "Nerest 1.4.1-22",
+    "changelog":  "Hive Velocity random delay 30-45ms + Only On Target (Aura/TriggerBot)",
+    "sha256":  "1e0e3c239a413b01c4a4a59caa30fa2f83d12634a8b295628dbdefdf61a5bf9d"
 }
