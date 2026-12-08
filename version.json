@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22419968,
-    "version":  "1.4.1-17",
+    "size":  22426112,
+    "version":  "1.4.1-18",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-17",
-    "changelog":  "Added LiquidGlass Dropdown ClickGui (default) with chip subsettings, centered marquee, alternating slide-in, and Aura/Surround RU translations",
-    "sha256":  "677a3b24e6f83449d10c92e5c3f576289263a0494ac31ddb1ebb90086d28e7ae"
+    "changelog_title":  "Nerest 1.4.1-18",
+    "changelog":  "Removed Velocity Hive PacketSim, added Velocity Delay mode, and added DropdownGui Search bar + lower description bar",
+    "sha256":  "c53243d5ea7584b621630c2a88e1cc7b7a525693854e6341c477321202279e3d"
 }
