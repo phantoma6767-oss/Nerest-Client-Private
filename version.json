@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22433280,
-    "version":  "1.4.1-26",
+    "size":  22436352,
+    "version":  "1.4.1-27",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-26",
-    "changelog":  "Fixed dimension change crash (BlockESP) & skipped strong KB sources (TNT/items) in Hive Velocity",
-    "sha256":  "931f22fa471d799ff2413659b4b3e2475ca5960616eb60e1f7ac1a70410ab6b3"
+    "changelog_title":  "Nerest 1.4.1-27",
+    "changelog":  "Hive Velocity outgoing NetworkStackLatency delay + scaling, +200% Hive disconnect sound, removed DropdownGui column outline",
+    "sha256":  "0556701d28ca5d1549369d0840b8cdf52ae135aa35610eb150909aafc243cdc1"
 }
