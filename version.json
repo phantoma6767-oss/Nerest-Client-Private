@@ -1,10 +1,10 @@
 ﻿{
-    "size":  22427648,
-    "version":  "1.4.1-24",
+    "size":  22432768,
+    "version":  "1.4.1-25",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-24",
-    "changelog":  "Improved Hive Velocity: direct motion scaling, float X/Y/Z randomization & streak anti-flag",
-    "sha256":  "26d618145f700c59f7a51d43a90a51a492540c6de2380e0a1e5dd63702340f8f"
+    "changelog_title":  "Nerest 1.4.1-25",
+    "changelog":  "Restored & improved Hive Velocity delay (30-45ms, float X/Y/Z, capped NetworkStackLatency hold)",
+    "sha256":  "e4f532f381df1e082d279d7968c7612d8eda837fc97d24e47a9fb0789d5f43f5"
 }
