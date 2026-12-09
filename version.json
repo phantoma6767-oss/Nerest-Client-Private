@@ -1,10 +1,10 @@
-﻿{
-    "size":  22436352,
-    "version":  "1.4.1-28",
-    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
-    "client_name":  "Nerest.dll",
-    "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-28",
-    "changelog":  "Hive Velocity Delay: 25-45ms hold, 85-100% chance, X=0%, Y=1%, strong KB skip",
-    "sha256":  "785bd7d443b7a7f3e721f8c1c794f171efd1face555c16616f42c325662d1bf9"
+{
+    "size": 22448640,
+    "version": "1.4.1-29",
+    "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name": "Nerest.dll",
+    "name": "Nerest Client",
+    "changelog_title": "Nerest 1.4.1-29",
+    "changelog": "iOS Liquid Glass backdrop refraction + chromatic edge wrap & white glow/outline across all HUDs/GUIs; Hive Velocity Delay 120-150ms hold, 20% H/V, 100% chance",
+    "sha256": "ac45d8b3236259ac8e972563b1e0396b0ffd9c71d482f78246c8b936106d75f2"
 }
