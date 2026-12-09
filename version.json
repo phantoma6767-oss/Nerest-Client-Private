@@ -1,10 +1,10 @@
 {
-    "size": 22448640,
-    "version": "1.4.1-29",
+    "size": 22439424,
+    "version": "1.4.1-30",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.1-29",
-    "changelog": "iOS Liquid Glass backdrop refraction + chromatic edge wrap & white glow/outline across all HUDs/GUIs; Hive Velocity Delay 120-150ms hold, 20% H/V, 100% chance",
-    "sha256": "ac45d8b3236259ac8e972563b1e0396b0ffd9c71d482f78246c8b936106d75f2"
+    "changelog_title": "Nerest 1.4.1-30",
+    "changelog": "Remove heavy D2D liquid refraction for smooth GUI FPS; keep clean Gaussian blur, crisp white outline, and soft inner white glow across all HUDs/GUIs",
+    "sha256": "c07c0254d9bcb089371f576283d51c6c71721b5d4e1a58248dad793e853d4f90"
 }
