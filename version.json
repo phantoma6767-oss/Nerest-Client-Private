@@ -1,10 +1,10 @@
 {
-    "size": 22439424,
-    "version": "1.4.1-30",
+    "size": 22433280,
+    "version": "1.4.1-31",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.1-30",
-    "changelog": "Remove heavy D2D liquid refraction for smooth GUI FPS; keep clean Gaussian blur, crisp white outline, and soft inner white glow across all HUDs/GUIs",
-    "sha256": "c07c0254d9bcb089371f576283d51c6c71721b5d4e1a58248dad793e853d4f90"
+    "changelog_title": "Nerest 1.4.1-31",
+    "changelog": "Hive Velocity: 600ms delay, 35% H/V, 96% chance; Regen & OreMiner smoother rotation & visible face aim",
+    "sha256": "7806b37e2d6bc3f6653100f19b3f6c033626741f478a091c7f20346391770c0b"
 }
