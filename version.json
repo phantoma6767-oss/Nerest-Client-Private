@@ -1,10 +1,10 @@
 ﻿{
     "size":  22436352,
-    "version":  "1.4.1-27",
+    "version":  "1.4.1-28",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-27",
-    "changelog":  "Hive Velocity outgoing NetworkStackLatency delay + scaling, +200% Hive disconnect sound, removed DropdownGui column outline",
-    "sha256":  "0556701d28ca5d1549369d0840b8cdf52ae135aa35610eb150909aafc243cdc1"
+    "changelog_title":  "Nerest 1.4.1-28",
+    "changelog":  "Hive Velocity Delay: 25-45ms hold, 85-100% chance, X=0%, Y=1%, strong KB skip",
+    "sha256":  "785bd7d443b7a7f3e721f8c1c794f171efd1face555c16616f42c325662d1bf9"
 }
