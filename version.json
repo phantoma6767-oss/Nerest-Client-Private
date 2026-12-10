@@ -1,10 +1,10 @@
 {
-    "size": 22433280,
-    "version": "1.4.1-31",
+    "size": 22581760,
+    "version": "1.4.1-32",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.1-31",
-    "changelog": "Hive Velocity: 600ms delay, 35% H/V, 96% chance; Regen & OreMiner smoother rotation & visible face aim",
-    "sha256": "7806b37e2d6bc3f6653100f19b3f6c033626741f478a091c7f20346391770c0b"
+    "changelog_title": "Nerest 1.4.1-32",
+    "changelog": "Removed Hive Velocity mode & StreamerMode; added Velocity Delay Randomize, Disabler FakeTimer, KickDecryptor, PingHolder, unified NameProtect (t.me/nerest_recode), Sunset theme, and animated Cloud Configs (.json + ratings)",
+    "sha256": "74ac2b5d8e19510fee5917b9bff55d4a089137397408b47ec5fca1c8cedfc1c9"
 }
