@@ -1,10 +1,10 @@
 {
-    "size": 22617600,
-    "version": "1.4.1-33",
+    "size": 22619648,
+    "version": "1.4.1-34",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.1-33",
-    "changelog": "Fix AutoCrit lingering jump, faster Friz rotation, non-rage TargetStrafe, fix DropdownGui search typing, rename sphere PNG assets, add glass Inventory HUD (default ON above hotbar), show opponent offhand in Nametags & TargetHUD",
-    "sha256": "8fdec8fbbad03d50cf677378be386d509cbaba3278842b4ab8f13716781cf07e"
+    "changelog_title": "Nerest 1.4.1-34",
+    "changelog": "Faster human-like Friz rotation (56 random hitbox points), new Friz Ray Check setting, Sigmo removed, Release build",
+    "sha256": "3962781e52c825f15902aba171168e446e88c805886f431bb977024cd2bee7db"
 }
