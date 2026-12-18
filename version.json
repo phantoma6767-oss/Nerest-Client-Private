@@ -1,0 +1,10 @@
+﻿{
+    "size":  24069632,
+    "version":  "1.4.1-57",
+    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name":  "Nerest.dll",
+    "name":  "Nerest Client",
+    "changelog_title":  "Nerest 1.4.1-57",
+    "changelog":  "Bold Stats header, larger HUD body text, standalone Arrows module, and smaller Watermark Nerest text",
+    "sha256":  "5fc52d9bde05277665b5018634ecbb477aa55424c5f243f2405b3cf3269d0f66"
+}
