@@ -1,0 +1,10 @@
+{
+    "size":  27722240,
+    "version":  "1.4.1-63",
+    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name":  "Nerest.dll",
+    "name":  "Nerest Client",
+    "changelog_title":  "Nerest 1.4.1-63",
+    "changelog":  "Added encrypted IRC visual sync so nearby Nerest players see each others cosmetics, pets, and emotes (including 67 floating text; excluding CustomModel)",
+    "sha256":  "4d7a958ffd14e6e3c02e63683686a69014961b91de91e8da27afe4fa07f58599"
+}
