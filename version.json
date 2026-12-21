@@ -1,10 +1,15 @@
 {
-    "size":  27722240,
-    "version":  "1.4.1-63",
+    "size":  29714432,
+    "version":  "1.4.1-64",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-63",
-    "changelog":  "Added encrypted IRC visual sync so nearby Nerest players see each others cosmetics, pets, and emotes (including 67 floating text; excluding CustomModel)",
-    "sha256":  "4d7a958ffd14e6e3c02e63683686a69014961b91de91e8da27afe4fa07f58599"
+    "changelog_title":  "Nerest 1.4.1-64",
+    "changelog":  [
+        "Added HUD Color toggle + color picker in Interface GUI (keeps transparency)",
+        "Changed MainMenu default background to Assets/PNG/def.png",
+        "Major LiquidGlass / AppleGlass / HUD FPS optimizations (quarter-res 5-tap blur, dynamic CBs, zero-alloc queue, removed redundant nested blurs)",
+        "Removed GNU ld dependency (native COFF asset embedder)"
+    ],
+    "sha256":  "ffdd44376f54b8c45aaf82f7758b2bc593000188f0bcfb9bf3cbf8ead9d8f4f3"
 }
