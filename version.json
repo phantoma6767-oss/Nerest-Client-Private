@@ -1,12 +1,13 @@
 {
-    "size": 38107648,
-    "version": "1.4.1-67",
+    "size": 38109696,
+    "version": "1.4.1-68",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.1-67",
+    "changelog_title": "Nerest 1.4.1-68",
     "changelog": [
-        "Increased Dropdown GUI height (16 visible rows, 30px row height, screen-height safe clamp) while keeping wider 288px columns and instant checkmark clipping"
+        "Slightly reduced Dropdown GUI height (14 visible rows, 29px row height, keeping wide 288px columns)",
+        "Added shared animated duck.gif empty-state display across all GUIs (Configs, Cosmetics, SoundCloud, Commands, Friends, IRC, Lua, Baritone)"
     ],
-    "sha256": "4d84763d7d1a8b9007c6a45bcc443ecbe71e484b1ee230fa840d47d81778b2c9"
+    "sha256": "e162edb5fd5520f52cd34bddf39ade9ff2bbc9a871e110e2c2edfa3fe8931f1d"
 }
