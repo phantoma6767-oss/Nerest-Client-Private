@@ -1,14 +1,17 @@
 {
-    "size":  29717504,
-    "version":  "1.4.1-65",
-    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
-    "client_name":  "Nerest.dll",
-    "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-65",
-    "changelog":  [
-        "Upgraded AppleGlass / LiquidGlass blur to smooth half-res 2-pass 5-tap bilinear Gaussian (zero pixelation, still optimized)",
-        "Converted all Interface GUI buttons, cards, and color picker boxes to translucent LiquidGlass style",
-        "Fixed Pets flickering, Z-fighting, and near-camera triangle glitches"
+    "size": 38107136,
+    "version": "1.4.1-66",
+    "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name": "Nerest.dll",
+    "name": "Nerest Client",
+    "changelog_title": "Nerest 1.4.1-66",
+    "changelog": [
+        "Added 100 emotes with live 3D player-skin previews, keybinds (emote_binds.json), and IRC sync directly in Cosmetics GUI (removed EmoteGui)",
+        "Fixed emote leg/torso/arm synchronization including full Cosmetics compatibility",
+        "Added animated GIF loader support (GifUtils.h) including MainMenu background.gif support",
+        "Added default-enabled SleepMode module with embedded duck.gif, MediaFoundation+XAudio2 looping lofi.mp3, topmost overlay, aim-movement wake, sound muting, and 63 non-repeating shuffled Russian phrases",
+        "Fixed SoundCloud seek bar teleporting (XAudio2 SamplesPlayed baseline), synced watermark lyrics instantly on seek, removed SoundCloud Player placeholder text, and made player bar taller/easier to scrub",
+        "Fixed Dropdown GUI checkbox clipping lag on scroll and made columns wider & more compact"
     ],
-    "sha256":  "e3313b54562dc47e29d1e40686307855f9667954f2f81183097a1593ceff5d56"
+    "sha256": "d266b480a3406cb9b53c8f0557ab6a9ec9319ce2c28bb50969d8d8808af3e4c6"
 }
