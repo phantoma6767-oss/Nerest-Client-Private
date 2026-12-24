@@ -1,14 +1,14 @@
 {
-    "size":  38117888,
-    "version":  "1.4.1-71",
+    "size":  38102528,
+    "version":  "1.4.1-72",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-71",
+    "changelog_title":  "Nerest 1.4.1-72",
     "changelog":  [
-                      "Translated all remaining SoundCloud GUI strings, error messages, and fallback lyrics to Russian",
-                      "Renamed Aura rotation NigerTime -\u003e PhoenixPE and settings NT -\u003e Ph (with updated Russian translations)",
-                      "Updated Interface defaults: Color Speed = 1.0, HUD Color enabled by default, HUD Glass Color = black (0, 0, 0)"
+                      "Removed standalone Wings module (replaced by Cosmetics wings)",
+                      "Slowed down Interface theme color transitions (~3x smoother and longer cycle)",
+                      "Added new Chams Gradient mode with smooth animated vertical Interface-theme gradient (in-game \u0026 PreviewGui)"
                   ],
-    "sha256":  "3c2ca3478ae25c0cb2c4a2620eb729d945ca418a9dd4c0a9a0289da64f0ac619"
+    "sha256":  "aa6c31089bb517d18cc8ec54e45fbc88ecc27ec4dd214461cecbf1fbcb842cb4"
 }
