@@ -1,14 +1,15 @@
 {
-    "size":  38102528,
-    "version":  "1.4.1-72",
+    "size":  38105088,
+    "version":  "1.4.1-73",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-72",
+    "changelog_title":  "Nerest 1.4.1-73",
     "changelog":  [
-                      "Removed standalone Wings module (replaced by Cosmetics wings)",
-                      "Slowed down Interface theme color transitions (~3x smoother and longer cycle)",
-                      "Added new Chams Gradient mode with smooth animated vertical Interface-theme gradient (in-game \u0026 PreviewGui)"
+                      "Fixed Baritone block aiming looking wrong direction (removed double +1.62 eye-height offset in 6 places, tightened yaw threshold \u0026 break aim check)",
+                      "Added Christmas theme \u0026 Christmas Exclusive section in Interface GUI with toggles for theme and decorations",
+                      "Added hanging Christmas garland string lights with single-layer glow across Dropdown columns and Social GUI top edge",
+                      "Translated SleepMode module description to Russian"
                   ],
-    "sha256":  "aa6c31089bb517d18cc8ec54e45fbc88ecc27ec4dd214461cecbf1fbcb842cb4"
+    "sha256":  "cf0e1832fa9cec2aa632bfa3e3f4a4696c8309a7b0c752d702442a4b981bd6df"
 }
