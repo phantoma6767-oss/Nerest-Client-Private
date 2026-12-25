@@ -1,15 +1,14 @@
 {
-    "size":  38105088,
-    "version":  "1.4.1-73",
+    "size":  38128640,
+    "version":  "1.4.1-74",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-73",
+    "changelog_title":  "Nerest 1.4.1-74",
     "changelog":  [
-                      "Fixed Baritone block aiming looking wrong direction (removed double +1.62 eye-height offset in 6 places, tightened yaw threshold \u0026 break aim check)",
-                      "Added Christmas theme \u0026 Christmas Exclusive section in Interface GUI with toggles for theme and decorations",
-                      "Added hanging Christmas garland string lights with single-layer glow across Dropdown columns and Social GUI top edge",
-                      "Translated SleepMode module description to Russian"
+                      "Added new CrystalAura combat module (inventory/hotbar obsidian + end_crystal placement, instant crystal detonation, None/Normal rotation, Russian description)",
+                      "Fixed CrystalAura crash (HitResult field swap \u0026 safe EnderCrystal attack transaction + SEH guards)",
+                      "Added Shulkers (all 17 colors) and Ender Chests to BlockESP with full Russian translations for all BlockESP settings and descriptions"
                   ],
-    "sha256":  "cf0e1832fa9cec2aa632bfa3e3f4a4696c8309a7b0c752d702442a4b981bd6df"
+    "sha256":  "84e29b9148e49484ae0ec2457a7bcc7555c83018462ba9269b335526129e8cda"
 }
