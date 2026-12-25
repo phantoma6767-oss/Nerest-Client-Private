@@ -1,14 +1,15 @@
 {
-    "size":  38172160,
-    "version":  "1.4.1-77",
+    "size":  37678080,
+    "version":  "1.4.1-78",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-77",
+    "changelog_title":  "Nerest 1.4.1-78",
     "changelog":  [
-                      "Fixed Chams player model scale (0.9375/16, no +0.05 float), interpolated positions (no 20 TPS lag), Rz*Ry*Rx bone order, pivots/sneak offset, and live per-bone BoneRenderEvent sync",
-                      "Fixed CrystalAura server crashes (0xC0000374 heap corruption under /MT) by switching to native GameMode::attack and rate-limiting swapSlots (600ms, plain/empty slot only)",
-                      "Fixed CrystalAura server crystal placement (in-place MobEquipmentPacket::mItem, 1-tick slot/aim sync, block-local clickPos, PlayerInput trigger, and 3-tier BDS/PMMP/Nukkit/Geyser placement scoring)"
+                      "Rewrote Chams 2.0 on D3D11/HLSL ps_4_0 with 7 modes (Theme, Custom, Gradient, LiquidGlass with live AppleGlass refraction/blur, Hologram, LiquidChrome, PulseWave), removed NightShader",
+                      "Added sub-pixel anti-aliased Chams outlines (core + feather ribbons) and fwidth() face edges, fixed backward S/S+A/S+D yaw, removed smoothYaw lag, synced local pLerped angles \u0026 live BoneRenderEvent bones",
+                      "Added Gui LiquidChrome toggle in Interface \u0026 InterfaceGui (enabled by default) rendered softly inside every GUI panel and per Dropdown column synced with open/close animations",
+                      "Switched Release build from /MT to /MD to match Minecraft heap (fixes 0xC0000374 heap corruption), fixed in-place NetworkStackItemDescriptor construction in InventoryTransactionPacket \u0026 AutoSwap, updated MaceHelper \u0026 CrystalAura"
                   ],
-    "sha256":  "44eb76174a2894fe11917d3754a650f0d1d111f6f8254319506de7527d50c4a2"
+    "sha256":  "581ff375711fa698300a483f70697140c347a7bab892e6879cb81cf5dec58e85"
 }
