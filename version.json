@@ -1,13 +1,14 @@
 {
-    "size":  37680640,
-    "version":  "1.4.1-79",
+    "size":  37699072,
+    "version":  "1.4.2",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-79",
+    "changelog_title":  "Nerest 1.4.2",
     "changelog":  [
-                      "Added Hud LiquidChrome toggle in Interface \u0026 InterfaceGui (enabled by default), separate from Gui LiquidChrome",
-                      "Integrated animated LiquidChrome shader into HudStyle::applePanel, classic HudStyle::card fallback, and Apollo Notifications — covering every HUD element (Watermark, SoundCloud bar/lyrics, TargetHUD, ArmorHUD, InventoryHUD, Keybinds, Keystrokes, PotionList, StaffList, Cooldowns, Stats, LevelInfo, EventDispatcher, Notifications, ShulkerView, CustomChat, Scaffold, OreMiner, Regen, Baritone, ItemESP, Nametags)"
+                      "Bumped client version strings from 1.4.1 to 1.4.2 (Watermark, Social GUI, window title)",
+                      "Ported Spectator Freecam from commit 9df2119 (Spectator + Classic modes, scroll speed, Sprint Multiplier, Smooth, Fly Where You Look, Show Body, Block Interact, top info bar)",
+                      "Includes Chams 2.0 (D3D11/HLSL ps_4_0, AA outlines, S/S+A/S+D yaw fix, live bones), Gui LiquidChrome \u0026 Hud LiquidChrome (default ON), and /MD heap + combat stability fixes"
                   ],
-    "sha256":  "849482a07625180c016f83267080bfb21b8bfe823032cbe830e805a09f444165"
+    "sha256":  "7f49ded40813b2df7e261444a49e237d5b0c15e2b77a221429d29ad6522b6dab"
 }
