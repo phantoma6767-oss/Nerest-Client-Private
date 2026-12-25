@@ -1,15 +1,13 @@
 {
-    "size":  37678080,
-    "version":  "1.4.1-78",
+    "size":  37680640,
+    "version":  "1.4.1-79",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-78",
+    "changelog_title":  "Nerest 1.4.1-79",
     "changelog":  [
-                      "Rewrote Chams 2.0 on D3D11/HLSL ps_4_0 with 7 modes (Theme, Custom, Gradient, LiquidGlass with live AppleGlass refraction/blur, Hologram, LiquidChrome, PulseWave), removed NightShader",
-                      "Added sub-pixel anti-aliased Chams outlines (core + feather ribbons) and fwidth() face edges, fixed backward S/S+A/S+D yaw, removed smoothYaw lag, synced local pLerped angles \u0026 live BoneRenderEvent bones",
-                      "Added Gui LiquidChrome toggle in Interface \u0026 InterfaceGui (enabled by default) rendered softly inside every GUI panel and per Dropdown column synced with open/close animations",
-                      "Switched Release build from /MT to /MD to match Minecraft heap (fixes 0xC0000374 heap corruption), fixed in-place NetworkStackItemDescriptor construction in InventoryTransactionPacket \u0026 AutoSwap, updated MaceHelper \u0026 CrystalAura"
+                      "Added Hud LiquidChrome toggle in Interface \u0026 InterfaceGui (enabled by default), separate from Gui LiquidChrome",
+                      "Integrated animated LiquidChrome shader into HudStyle::applePanel, classic HudStyle::card fallback, and Apollo Notifications — covering every HUD element (Watermark, SoundCloud bar/lyrics, TargetHUD, ArmorHUD, InventoryHUD, Keybinds, Keystrokes, PotionList, StaffList, Cooldowns, Stats, LevelInfo, EventDispatcher, Notifications, ShulkerView, CustomChat, Scaffold, OreMiner, Regen, Baritone, ItemESP, Nametags)"
                   ],
-    "sha256":  "581ff375711fa698300a483f70697140c347a7bab892e6879cb81cf5dec58e85"
+    "sha256":  "849482a07625180c016f83267080bfb21b8bfe823032cbe830e805a09f444165"
 }
