@@ -1,14 +1,13 @@
 {
-    "size":  38134784,
-    "version":  "1.4.1-75",
+    "size":  38151680,
+    "version":  "1.4.1-76",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-75",
+    "changelog_title":  "Nerest 1.4.1-76",
     "changelog":  [
-                      "Fixed PvP crash in PacketReceiveHook (added SEH guard around incoming packet handler matching PacketSendHook)",
-                      "Hardened CrystalAura MobEquipmentPacket byte fields and SEH-wrapped inventory swapSlots",
-                      "Added new NoTotemAnimations Visual module (cancels ActorEvent::TALISMAN_ACTIVATE, full Russian UI)"
+                      "Added new TotemParticles Visual module (hides vanilla totem pop/particles and spawns HitParticles-style particles with gravity \u0026 real ground bounce, full Russian UI)",
+                      "Fixed CrystalAura sometimes placing only obsidian (synchronous MobEquipmentPacket before buildBlock, relaxed canFitCrystalAbove check, proper slot swap order)"
                   ],
-    "sha256":  "8ffacdd6492964dec88ac220140b3911051e68fb49266ed4401ebe86db0e581f"
+    "sha256":  "0e44ee7bff094185ca1967acf516630cd58efc6b914a40af84f6e370a448e9d4"
 }
