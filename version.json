@@ -1,14 +1,14 @@
 {
-    "size":  38128640,
-    "version":  "1.4.1-74",
+    "size":  38134784,
+    "version":  "1.4.1-75",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-74",
+    "changelog_title":  "Nerest 1.4.1-75",
     "changelog":  [
-                      "Added new CrystalAura combat module (inventory/hotbar obsidian + end_crystal placement, instant crystal detonation, None/Normal rotation, Russian description)",
-                      "Fixed CrystalAura crash (HitResult field swap \u0026 safe EnderCrystal attack transaction + SEH guards)",
-                      "Added Shulkers (all 17 colors) and Ender Chests to BlockESP with full Russian translations for all BlockESP settings and descriptions"
+                      "Fixed PvP crash in PacketReceiveHook (added SEH guard around incoming packet handler matching PacketSendHook)",
+                      "Hardened CrystalAura MobEquipmentPacket byte fields and SEH-wrapped inventory swapSlots",
+                      "Added new NoTotemAnimations Visual module (cancels ActorEvent::TALISMAN_ACTIVATE, full Russian UI)"
                   ],
-    "sha256":  "84e29b9148e49484ae0ec2457a7bcc7555c83018462ba9269b335526129e8cda"
+    "sha256":  "8ffacdd6492964dec88ac220140b3911051e68fb49266ed4401ebe86db0e581f"
 }
