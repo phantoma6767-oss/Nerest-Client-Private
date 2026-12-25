@@ -1,13 +1,14 @@
-{
-    "size":  38151680,
-    "version":  "1.4.1-76",
+﻿{
+    "size":  38172160,
+    "version":  "1.4.1-77",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.1-76",
+    "changelog_title":  "Nerest 1.4.1-77",
     "changelog":  [
-                      "Added new TotemParticles Visual module (hides vanilla totem pop/particles and spawns HitParticles-style particles with gravity \u0026 real ground bounce, full Russian UI)",
-                      "Fixed CrystalAura sometimes placing only obsidian (synchronous MobEquipmentPacket before buildBlock, relaxed canFitCrystalAbove check, proper slot swap order)"
+                      "Fixed Chams player model scale (0.9375/16, no +0.05 float), interpolated positions (no 20 TPS lag), Rz*Ry*Rx bone order, pivots/sneak offset, and live per-bone BoneRenderEvent sync",
+                      "Fixed CrystalAura server crashes (0xC0000374 heap corruption under /MT) by switching to native GameMode::attack and rate-limiting swapSlots (600ms, plain/empty slot only)",
+                      "Fixed CrystalAura server crystal placement (in-place MobEquipmentPacket::mItem, 1-tick slot/aim sync, block-local clickPos, PlayerInput trigger, and 3-tier BDS/PMMP/Nukkit/Geyser placement scoring)"
                   ],
-    "sha256":  "0e44ee7bff094185ca1967acf516630cd58efc6b914a40af84f6e370a448e9d4"
+    "sha256":  "44eb76174a2894fe11917d3754a650f0d1d111f6f8254319506de7527d50c4a2"
 }
