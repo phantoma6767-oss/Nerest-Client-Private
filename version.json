@@ -1,12 +1,13 @@
 {
-    "size": 38213632,
-    "version": "1.4.2-6",
+    "size": 38215680,
+    "version": "1.4.2-7",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-6",
+    "changelog_title": "Nerest 1.4.2-7",
     "changelog": [
-        "Исправлен случайный краш клиента при включении AimBot по бинду (добавлена SEH-защита и проверка валидности указателей актёров)"
+        "CustomSky: небо с шейдерами теперь продолжает работать и при открытых контейнерах (инвентарь, сундуки, шалкеры и т.д.)",
+        "Dropdown ClickGUI: исправлен баг с открытием настроек у последнего модуля внизу категории (добавлена автопрокрутка и корректировка обрезки)"
     ],
-    "sha256": "4313011fd8c926cb0fc2c2cb1a6e08d06a13b22a1bd1296244688389fa2a4c07"
+    "sha256": "bd81134ec42249697e5baf67fbdf6bab47380493e302f938eb8480851befd156"
 }
