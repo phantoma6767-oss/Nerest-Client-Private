@@ -1,15 +1,14 @@
 {
-    "size":  37986816,
-    "version":  "1.4.2-1",
-    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
-    "client_name":  "Nerest.dll",
-    "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.2-1",
-    "changelog":  [
-                      "Added ChunkAnimator visual module (RenderDragon chunk dispatcher hook with Column/SubChunk modes, easing curves, height offset, and teleport reset)",
-                      "Added LiquidGlass Scoreboard (default ON, scale 1.1) and CustomHotbar with native game textures + vanilla suppression",
-                      "Fixed EXCEPTION_ACCESS_VIOLATION crashes in InventoryTransaction::addAction using Bedrock native allocator and ScopedInventoryAction",
-                      "Removed Chams Player mode and ESP Outline style"
-                  ],
-    "sha256":  "2eb018aabb911be9708836f35c2cc05d6dcebc7af85023bc9bddf0720bbc44b7"
+    "size": 38159872,
+    "version": "1.4.2-2",
+    "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name": "Nerest.dll",
+    "name": "Nerest Client",
+    "changelog_title": "Nerest 1.4.2-2",
+    "changelog": [
+        "Добавлен модуль Custom Sky: замена ванильного неба на 9 анимированных 3D-шейдеров (Galaxy, Space, LiquidChrome, Aurora, Nebula, Plasma, Prism, Sunset, Lightning) для DirectX 11 и DirectX 12",
+        "Добавлен Custom Loading Screen: кастомный экран загрузки в стиле LiquidGlass с русским интерфейсом без лишнего свечения",
+        "Объединены Custom Hotbar, Scoreboard, главное меню с фоном Nebula и экран загрузки в единый модуль CustomUI с обновлёнными кнопками на русском языке"
+    ],
+    "sha256": "8885bef4fbd535e130e801e8733e7ef6f58b7822709baa3f6a877488187fbb69"
 }
