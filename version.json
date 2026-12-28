@@ -1,15 +1,13 @@
 {
-    "size": 38209024,
-    "version": "1.4.2-4",
+    "size": 38212608,
+    "version": "1.4.2-5",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-4",
+    "changelog_title": "Nerest 1.4.2-5",
     "changelog": [
-        "Исправлены тихие краши (в том числе с конфигом lb.json, CustomSky и ChunkAnimator): устранена блокировка/гонка потоков в event_dispatcher и визуальных модулях, добавлена SEH-защита COM-указателей D3D11 и реентерабельности ChunkAnimator",
-        "Усилен ExceptionHandler (VectoredContinueHandler + SIGABRT) для гарантированного сохранения crash.log",
-        "Улучшен OreMiner: исправлена высота глаз в Bedrock (убран лишний сдвиг +1.62), добавлен приоритет открытых руд, проверка досягаемости/копания через препятствия, пропуск защищённых блоков (4 сек) и восстановление слота",
-        "Улучшена Hive-ротация в Regen (и OreMiner): быстрая наводка уровня Aura с GCD-квантованием, проверка попадания луча в блок, CameraLock без дёрганья мыши и плавный переход по жиле"
+        "Исправлен краш Minecraft.Windows.exe+0x47D7FBC при игре с конфигом hive.json: добавлен хук-защита ChunkSafetyGuard перед чтением LevelChunk::mSubChunks (исключает обращение к пустым/недогруженным подчанкам на серверах)",
+        "Исправлен BlockESP: добавлена проверка границ subChunks и защита от деления на ноль при сканировании чанков"
     ],
-    "sha256": "545ede14cd5d33f310f4a7341e62dbcc870b85089f6d7862661a5d4485a7e07f"
+    "sha256": "3b3e021a0248b753a447094d08f7523e9792b28ddfb0abd0eb83856cbd4210dd"
 }
