@@ -1,14 +1,15 @@
 {
-    "size": 38160896,
-    "version": "1.4.2-3",
+    "size": 38209024,
+    "version": "1.4.2-4",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-3",
+    "changelog_title": "Nerest 1.4.2-4",
     "changelog": [
-        "Исправлен Custom Sky на серверах: детерминированный выбор основного прохода мира и глубины для D3D11 и D3D12 (убран полноэкранный оверлей)",
-        "Убран Debug-оверлей из Custom Sky в релизной сборке",
-        "Обновлён ChunkAnimator: анимация теперь срабатывает только при загрузке новых чанков (убран повтор при повороте камеры)"
+        "Исправлены тихие краши (в том числе с конфигом lb.json, CustomSky и ChunkAnimator): устранена блокировка/гонка потоков в event_dispatcher и визуальных модулях, добавлена SEH-защита COM-указателей D3D11 и реентерабельности ChunkAnimator",
+        "Усилен ExceptionHandler (VectoredContinueHandler + SIGABRT) для гарантированного сохранения crash.log",
+        "Улучшен OreMiner: исправлена высота глаз в Bedrock (убран лишний сдвиг +1.62), добавлен приоритет открытых руд, проверка досягаемости/копания через препятствия, пропуск защищённых блоков (4 сек) и восстановление слота",
+        "Улучшена Hive-ротация в Regen (и OreMiner): быстрая наводка уровня Aura с GCD-квантованием, проверка попадания луча в блок, CameraLock без дёрганья мыши и плавный переход по жиле"
     ],
-    "sha256": "7473a1f6328202012d47892278e977b040fb55a44a6262bceef1cc2cac7bd8a0"
+    "sha256": "545ede14cd5d33f310f4a7341e62dbcc870b85089f6d7862661a5d4485a7e07f"
 }
