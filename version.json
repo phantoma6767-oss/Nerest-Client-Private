@@ -1,14 +1,14 @@
 {
-    "size": 38159872,
-    "version": "1.4.2-2",
+    "size": 38160896,
+    "version": "1.4.2-3",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-2",
+    "changelog_title": "Nerest 1.4.2-3",
     "changelog": [
-        "Добавлен модуль Custom Sky: замена ванильного неба на 9 анимированных 3D-шейдеров (Galaxy, Space, LiquidChrome, Aurora, Nebula, Plasma, Prism, Sunset, Lightning) для DirectX 11 и DirectX 12",
-        "Добавлен Custom Loading Screen: кастомный экран загрузки в стиле LiquidGlass с русским интерфейсом без лишнего свечения",
-        "Объединены Custom Hotbar, Scoreboard, главное меню с фоном Nebula и экран загрузки в единый модуль CustomUI с обновлёнными кнопками на русском языке"
+        "Исправлен Custom Sky на серверах: детерминированный выбор основного прохода мира и глубины для D3D11 и D3D12 (убран полноэкранный оверлей)",
+        "Убран Debug-оверлей из Custom Sky в релизной сборке",
+        "Обновлён ChunkAnimator: анимация теперь срабатывает только при загрузке новых чанков (убран повтор при повороте камеры)"
     ],
-    "sha256": "8885bef4fbd535e130e801e8733e7ef6f58b7822709baa3f6a877488187fbb69"
+    "sha256": "7473a1f6328202012d47892278e977b040fb55a44a6262bceef1cc2cac7bd8a0"
 }
