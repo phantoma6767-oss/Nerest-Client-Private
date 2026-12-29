@@ -1,16 +1,14 @@
 {
-  "size": 38248448,
-  "version": "1.4.2-13",
+  "size": 38267392,
+  "version": "1.4.2-14",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-13",
+  "changelog_title": "Nerest 1.4.2-14",
   "changelog": [
-    "Freecam: перенесён режим Наблюдатель (полный noclip и скрытие руки/хотбара) и обычный режим с сохранением тела на сервере",
-    "Freecam: добавлен плавный полёт с инерцией Spectator, полёт по взгляду (3D Look Flight) и изменение скорости колёсиком мыши",
-    "Freecam: добавлена подсветка реального положения тела с дистанцией и Spectator HUD в стиле клиента",
-    "Безопасность: вся работа с игроком перенесена в игровой поток, добавлен автовозврат при телепорте и смене мира",
-    "Обновлены переводы настроек и добавлен юнит-тест FreecamFlightTest"
+    "CustomSky: добавлено 10 новых светящихся 3D-шейдеров неба (Supernova, BlackHole, SolarFlare, Starlight, CyberNeon, CosmicLotus, CrystalCavern, StardustWaves, Eclipse, Inferno)",
+    "CustomSky: режим Plasma перенесён с фона главного меню («Плазма») с магнитными дугами и неоновыми разрядами в 3D",
+    "CustomSky: полностью улучшен шейдер Aurora — яркая ионизированная кромка, вертикальные магнитные лучи и объёмное свечение"
   ],
-  "sha256": "fa8d48b14956034a6873888f67a53ad3e457be54806eefbc3b2dcd74bda8fb83"
+  "sha256": "f41c16f4bfe1ae79a29614bcf69a55c3a04b1b7e8a0aa126df49121c955e091a"
 }
