@@ -1,16 +1,17 @@
 {
-    "size": 38217216,
-    "version": "1.4.2-9",
-    "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
-    "client_name": "Nerest.dll",
-    "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-9",
-    "changelog": [
-        "Исправлен случайный краш при входе в матч (SkyWars / смена мира, 0x47D7FBC / 0x535D0AA)",
-        "ChunkSafetyGuard: добавлена SEH-защита вызова проверки чанков от гонки потоков при загрузке подчанков",
-        "ActorUtils: список сущностей и кэш теперь обновляются только в игровом тике без гонки с рендер-потоком",
-        "CustomSky / AutoScale / InventoryMove / Optimization: убраны небезопасные записи и чтения в память игры из рендер/фонового потока",
-        "CustomUI: устранена потенциальная двойная очистка буфера текста в NameProtect и исправлена сигнатура drawImage"
-    ],
-    "sha256": "159f75d70df815a2fe8d26b242c4e8b4b9883cd388851a574799cefa6266c1a7"
+    "size":  38259712,
+    "version":  "1.4.2-10",
+    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+    "client_name":  "Nerest.dll",
+    "name":  "Nerest Client",
+    "changelog_title":  "Nerest 1.4.2-10",
+    "changelog":  [
+                      "Масштабная анти-краш переработка ядра: устранена тихая коррупция кучи (0xC0000374) при смене измерения и долгих сессиях",
+                      "Потокобезопасные Keyboard (lock-free атомарный массив клавиш), ImGui-очередь ввода с WndProc на рендер-поток, Audio/XAudio2 и FontHelper",
+                      "Исправлен жизненный цикл MinHook/Detour, PacketReceiveHook, event_dispatcher, D3DHook/CustomSkyHook COM-утечки и выгрузка (FreeLibraryAndExitThread)",
+                      "ActorUtils: поиск по runtimeId/uniqueId вне игрового потока теперь использует потокобезопасный снимок без обращения к живому энTT-реестру",
+                      "Защищены от гонок и nullptr: AntiBot, Notifications, AutoQueue, ChunkAnimator, PotionList, Cooldowns, LevelInfo, Stats, OreMiner, Aura, TargetStrafe, Speed, Fly, LongJump, DamageSpeed, Freecam, Jesus, ClientInstance, Actor, ItemUtils и др.",
+                      "ExceptionHandler / StackWalker: добавлен zero-heap аварийный дамп для 0xC0000374 / 0xC0000409 даже внутри ntdll.dll"
+                  ],
+    "sha256":  "d26b7419ee1f5ab0c7a38c55cf624db6b8be80d9575ff36ae49d8cdc6a51250c"
 }
