@@ -1,13 +1,16 @@
 {
-    "size":  38263808,
-    "version":  "1.4.2-11",
+    "size":  38263296,
+    "version":  "1.4.2-12",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.2-11",
+    "changelog_title":  "Nerest 1.4.2-12",
     "changelog":  [
-                      "Исправлен ввод мыши и клавиатуры в ClickGUI и меню: подключён ImGuiInputBridge в D3DHook (клики, наведение, скролл и ввод текста снова работают)",
-                      "Исправлены утечки текстур/COM-объектов в D3DHook, потокобезопасная проверка открытых окон в ClickGui и корректный сброс ввода при выгрузке"
+                      "Исправлен краш при смене измерения (/hub, вход в матч) в FrameBuilder +0x535D0AA и повреждение кучи 0xC0000374",
+                      "NoRender: убран опасный буфер материала со стека, вызывавший коррупцию рендера и RtlFreeHeap",
+                      "CustomSkyHook \u0026 ChunkAnimatorBridge: исправлена передача всех 8 аргументов в ABI-перехватчиках и очистка таргетов при смене мира",
+                      "ChunkAnimator, BlockESP, Optimization и Nerest thread: добавлена защита от гонок потоков и синхронизация опций неба",
+                      "Очистка клиента: удалены неиспользуемые хуки и устаревшие модули (ActorRenderDispatcherHook, RenderItemInHandHook, UpdateForm, RobloxCamera)"
                   ],
-    "sha256":  "71ce4e37791790a42a0fa63485f32dee78358c3aed2b5f1390a7315ef7b2ce45"
+    "sha256":  "3695fea9d20f4933d7de265ef131afa69d3c600a0cbbb0bc8884aa40de172a0f"
 }
