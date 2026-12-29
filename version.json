@@ -1,17 +1,13 @@
 {
-    "size":  38259712,
-    "version":  "1.4.2-10",
+    "size":  38263808,
+    "version":  "1.4.2-11",
     "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name":  "Nerest.dll",
     "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.2-10",
+    "changelog_title":  "Nerest 1.4.2-11",
     "changelog":  [
-                      "Масштабная анти-краш переработка ядра: устранена тихая коррупция кучи (0xC0000374) при смене измерения и долгих сессиях",
-                      "Потокобезопасные Keyboard (lock-free атомарный массив клавиш), ImGui-очередь ввода с WndProc на рендер-поток, Audio/XAudio2 и FontHelper",
-                      "Исправлен жизненный цикл MinHook/Detour, PacketReceiveHook, event_dispatcher, D3DHook/CustomSkyHook COM-утечки и выгрузка (FreeLibraryAndExitThread)",
-                      "ActorUtils: поиск по runtimeId/uniqueId вне игрового потока теперь использует потокобезопасный снимок без обращения к живому энTT-реестру",
-                      "Защищены от гонок и nullptr: AntiBot, Notifications, AutoQueue, ChunkAnimator, PotionList, Cooldowns, LevelInfo, Stats, OreMiner, Aura, TargetStrafe, Speed, Fly, LongJump, DamageSpeed, Freecam, Jesus, ClientInstance, Actor, ItemUtils и др.",
-                      "ExceptionHandler / StackWalker: добавлен zero-heap аварийный дамп для 0xC0000374 / 0xC0000409 даже внутри ntdll.dll"
+                      "Исправлен ввод мыши и клавиатуры в ClickGUI и меню: подключён ImGuiInputBridge в D3DHook (клики, наведение, скролл и ввод текста снова работают)",
+                      "Исправлены утечки текстур/COM-объектов в D3DHook, потокобезопасная проверка открытых окон в ClickGui и корректный сброс ввода при выгрузке"
                   ],
-    "sha256":  "d26b7419ee1f5ab0c7a38c55cf624db6b8be80d9575ff36ae49d8cdc6a51250c"
+    "sha256":  "71ce4e37791790a42a0fa63485f32dee78358c3aed2b5f1390a7315ef7b2ce45"
 }
