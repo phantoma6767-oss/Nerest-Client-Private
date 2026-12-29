@@ -1,16 +1,16 @@
 {
-    "size":  38263296,
-    "version":  "1.4.2-12",
-    "download_url":  "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
-    "client_name":  "Nerest.dll",
-    "name":  "Nerest Client",
-    "changelog_title":  "Nerest 1.4.2-12",
-    "changelog":  [
-                      "Исправлен краш при смене измерения (/hub, вход в матч) в FrameBuilder +0x535D0AA и повреждение кучи 0xC0000374",
-                      "NoRender: убран опасный буфер материала со стека, вызывавший коррупцию рендера и RtlFreeHeap",
-                      "CustomSkyHook \u0026 ChunkAnimatorBridge: исправлена передача всех 8 аргументов в ABI-перехватчиках и очистка таргетов при смене мира",
-                      "ChunkAnimator, BlockESP, Optimization и Nerest thread: добавлена защита от гонок потоков и синхронизация опций неба",
-                      "Очистка клиента: удалены неиспользуемые хуки и устаревшие модули (ActorRenderDispatcherHook, RenderItemInHandHook, UpdateForm, RobloxCamera)"
-                  ],
-    "sha256":  "3695fea9d20f4933d7de265ef131afa69d3c600a0cbbb0bc8884aa40de172a0f"
+  "size": 38248448,
+  "version": "1.4.2-13",
+  "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
+  "client_name": "Nerest.dll",
+  "name": "Nerest Client",
+  "changelog_title": "Nerest 1.4.2-13",
+  "changelog": [
+    "Freecam: перенесён режим Наблюдатель (полный noclip и скрытие руки/хотбара) и обычный режим с сохранением тела на сервере",
+    "Freecam: добавлен плавный полёт с инерцией Spectator, полёт по взгляду (3D Look Flight) и изменение скорости колёсиком мыши",
+    "Freecam: добавлена подсветка реального положения тела с дистанцией и Spectator HUD в стиле клиента",
+    "Безопасность: вся работа с игроком перенесена в игровой поток, добавлен автовозврат при телепорте и смене мира",
+    "Обновлены переводы настроек и добавлен юнит-тест FreecamFlightTest"
+  ],
+  "sha256": "fa8d48b14956034a6873888f67a53ad3e457be54806eefbc3b2dcd74bda8fb83"
 }
