@@ -1,16 +1,16 @@
 {
-    "size": 38217728,
-    "version": "1.4.2-8",
+    "size": 38217216,
+    "version": "1.4.2-9",
     "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
     "client_name": "Nerest.dll",
     "name": "Nerest Client",
-    "changelog_title": "Nerest 1.4.2-8",
+    "changelog_title": "Nerest 1.4.2-9",
     "changelog": [
-        "Исправлены случайные краши в игре (в том числе при игре с конфигом hive.json и кастомным интерфейсом)",
-        "CustomUI: синхронизация скрытия/возврата ванильного скорборда перенесена с рендер-потока в игровой тик",
-        "HotbarUiBridge: исправлено чтение за пределами структуры RawResourceLocation при обновлении текстур хотбара",
-        "Level / ActorList: убрана небезопасная запись в память сущностей при переборе списка игроков из разных потоков",
-        "InventoryMove: исправлен размер и адрес патча/восстановления байтов с потокобезопасной блокировкой"
+        "Исправлен случайный краш при входе в матч (SkyWars / смена мира, 0x47D7FBC / 0x535D0AA)",
+        "ChunkSafetyGuard: добавлена SEH-защита вызова проверки чанков от гонки потоков при загрузке подчанков",
+        "ActorUtils: список сущностей и кэш теперь обновляются только в игровом тике без гонки с рендер-потоком",
+        "CustomSky / AutoScale / InventoryMove / Optimization: убраны небезопасные записи и чтения в память игры из рендер/фонового потока",
+        "CustomUI: устранена потенциальная двойная очистка буфера текста в NameProtect и исправлена сигнатура drawImage"
     ],
-    "sha256": "b70829bb8547650975f8567d5f9bb33ae1ac4de53d064bd5e16fa7a30acbdd1b"
+    "sha256": "159f75d70df815a2fe8d26b242c4e8b4b9883cd388851a574799cefa6266c1a7"
 }
