@@ -1,14 +1,16 @@
 {
-  "size": 38267392,
-  "version": "1.4.2-14",
+  "size": 38270976,
+  "version": "1.4.2-15",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-14",
+  "changelog_title": "Nerest 1.4.2-15",
   "changelog": [
-    "CustomSky: добавлено 10 новых светящихся 3D-шейдеров неба (Supernova, BlackHole, SolarFlare, Starlight, CyberNeon, CosmicLotus, CrystalCavern, StardustWaves, Eclipse, Inferno)",
-    "CustomSky: режим Plasma перенесён с фона главного меню («Плазма») с магнитными дугами и неоновыми разрядами в 3D",
-    "CustomSky: полностью улучшен шейдер Aurora — яркая ионизированная кромка, вертикальные магнитные лучи и объёмное свечение"
+    "Исправлен краш opengl32.dll (glGenTextures) и краши при включении/выключении модулей",
+    "Optimization: синхронизация графических опций перенесена в игровой/UI-поток, отключено опасное живое переключение режима графики и многопоточного рендера",
+    "ModuleManager и Module: добавлена SEH-защита при включении/выключении модулей и потокобезопасное чтение имён",
+    "FullBright, Freelook, AutoScale, AspectRatio, AntiInvisible, SwingAnimations: исправлены гонки потоков, ECS/Options и null-указатели при переключении",
+    "Watermark, Timer, RainShader, CustomModel, ItemESP, Scaffold, HitBoxes, Criticals, SkinStealer, NetSkip и Interface: добавлены проверки указателей и TRY_CALL"
   ],
-  "sha256": "f41c16f4bfe1ae79a29614bcf69a55c3a04b1b7e8a0aa126df49121c955e091a"
+  "sha256": "dde564b2e042521f358b7513b0f7c0c9981f54eab2d94b3c7bc90115d52fc463"
 }
