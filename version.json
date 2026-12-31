@@ -1,17 +1,16 @@
 {
-  "size": 38387712,
-  "version": "1.4.2-16",
+  "size": 38395392,
+  "version": "1.4.2-17",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-16",
+  "changelog_title": "Nerest 1.4.2-17",
   "changelog": [
-    "Новый модуль StarveSprint: позволяет бегать (спринт) даже при уровне голода ниже 3 делений",
-    "Новый модуль FakePlayer: спавнит локального тестового клона игрока рядом с вами для тренировок и проверки модулей",
-    "CustomUI: кастомный чат перенесён внутрь модуля CustomUI, отдельный модуль CustomChat удалён",
-    "ToggleSounds: добавлен новый звуковой режим Soft (soft_on / soft_off)",
-    "Disabler: добавлены новые режимы NetherGames и SelfDamage (поиск пустого слота или слота без оружия в хотбаре, настройка CPS от 1 до 20)",
-    "Удалены модуль XRay и режим NeverTime в Speed; команда Neural .record больше не записывает CPS для полного контроля через Aura"
+    "Исправлена ошибка ABI в ConnectionRequest::create, вызывавшая повреждение кучи (STATUS_HEAP_CORRUPTION) при заходе на сервер",
+    "Устранены гонки потоков: тик модулей, загрузка конфигов, байт-патчи и инициализация хуков перенесены в безопасный основной игровой поток",
+    "Добавлено безопасное SEH-чтение и запись строк движка (Actor::setNametag / setLocalName, HoverTextRenderer, Bone::mBoneStr) без кросс-CRT утечек и повреждений памяти",
+    "Добавлена потокобезопасная защита кешей ModuleManager (thread_local getModule<T> и синхронизированный getModulesInCategory) и потокобезопасная очередь загрузки конфигов",
+    "Исправлены проверки слотов и NBT в ItemStack, ItemHelper, Aura и SwingAnimations для предотвращения случайных вылетов в бою и при работе с инвентарём"
   ],
-  "sha256": "55e4fabc1a9bac7576f4420b3969f150b26819f5a85f5f921a64f02c54265e2a"
+  "sha256": "459e994c6db281764f2afbc38dbe3ed5f812d152356bde086737663fa7fe9a51"
 }
