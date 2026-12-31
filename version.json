@@ -1,16 +1,17 @@
 {
-  "size": 38270976,
-  "version": "1.4.2-15",
+  "size": 38387712,
+  "version": "1.4.2-16",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-15",
+  "changelog_title": "Nerest 1.4.2-16",
   "changelog": [
-    "Исправлен краш opengl32.dll (glGenTextures) и краши при включении/выключении модулей",
-    "Optimization: синхронизация графических опций перенесена в игровой/UI-поток, отключено опасное живое переключение режима графики и многопоточного рендера",
-    "ModuleManager и Module: добавлена SEH-защита при включении/выключении модулей и потокобезопасное чтение имён",
-    "FullBright, Freelook, AutoScale, AspectRatio, AntiInvisible, SwingAnimations: исправлены гонки потоков, ECS/Options и null-указатели при переключении",
-    "Watermark, Timer, RainShader, CustomModel, ItemESP, Scaffold, HitBoxes, Criticals, SkinStealer, NetSkip и Interface: добавлены проверки указателей и TRY_CALL"
+    "Новый модуль StarveSprint: позволяет бегать (спринт) даже при уровне голода ниже 3 делений",
+    "Новый модуль FakePlayer: спавнит локального тестового клона игрока рядом с вами для тренировок и проверки модулей",
+    "CustomUI: кастомный чат перенесён внутрь модуля CustomUI, отдельный модуль CustomChat удалён",
+    "ToggleSounds: добавлен новый звуковой режим Soft (soft_on / soft_off)",
+    "Disabler: добавлены новые режимы NetherGames и SelfDamage (поиск пустого слота или слота без оружия в хотбаре, настройка CPS от 1 до 20)",
+    "Удалены модуль XRay и режим NeverTime в Speed; команда Neural .record больше не записывает CPS для полного контроля через Aura"
   ],
-  "sha256": "dde564b2e042521f358b7513b0f7c0c9981f54eab2d94b3c7bc90115d52fc463"
+  "sha256": "55e4fabc1a9bac7576f4420b3969f150b26819f5a85f5f921a64f02c54265e2a"
 }
