@@ -1,16 +1,16 @@
 {
-  "size": 38395392,
-  "version": "1.4.2-17",
+  "size": 38571520,
+  "version": "1.4.2-18",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-17",
+  "changelog_title": "Nerest 1.4.2-18",
   "changelog": [
-    "Исправлена ошибка ABI в ConnectionRequest::create, вызывавшая повреждение кучи (STATUS_HEAP_CORRUPTION) при заходе на сервер",
-    "Устранены гонки потоков: тик модулей, загрузка конфигов, байт-патчи и инициализация хуков перенесены в безопасный основной игровой поток",
-    "Добавлено безопасное SEH-чтение и запись строк движка (Actor::setNametag / setLocalName, HoverTextRenderer, Bone::mBoneStr) без кросс-CRT утечек и повреждений памяти",
-    "Добавлена потокобезопасная защита кешей ModuleManager (thread_local getModule<T> и синхронизированный getModulesInCategory) и потокобезопасная очередь загрузки конфигов",
-    "Исправлены проверки слотов и NBT в ItemStack, ItemHelper, Aura и SwingAnimations для предотвращения случайных вылетов в бою и при работе с инвентарём"
+    "Исправлена ошибка инициализации D3DHook::present и добавлены проверки нулевых указателей устройства и контекста рендера при сбое инициализации",
+    "Исправлен вылет в BlockESP и StashESP: убран висячий указатель на Block*, добавлено ограничение вершин для ImGui и проверка координат",
+    "Исправлен расчёт выпуклой оболочки в MathUtils::getBoxPoints для корректной и безопасной отрисовки ESP-боксов",
+    "Переведены на русский язык все описания настроек модулей (933 описания) в Dropdown GUI и Social GUI",
+    "Обновлены скруглённые тени LiquidGlass/HUD, удалены лишние шейдерные эффекты и исправлено вращение головы в CustomModel на камере F5"
   ],
-  "sha256": "459e994c6db281764f2afbc38dbe3ed5f812d152356bde086737663fa7fe9a51"
+  "sha256": "94de293174d28d32eda21700b57f4b5c07b872ffab60620da50a34c0e03098ef"
 }
