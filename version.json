@@ -1,13 +1,15 @@
 {
-  "size": 38500864,
-  "version": "1.4.2-23",
+  "size": 39324672,
+  "version": "1.4.2-24",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-23",
+  "changelog_title": "Nerest 1.4.2-24",
   "changelog": [
-    "В анимации контейнеров CustomUI по умолчанию установлен стиль «Пружина» (Spring / BackOut с мягким отскоком)",
-    "Добавлен выбор стиля анимации контейнеров: Пружина, Плавный, Энергичный, Отскок, Упругий и Дуга"
+    "Устранена перезапись vtable ItemStack в PlayerInventory (+0x1C), вызывавшая случайные вылеты и сбой InventoryTransaction::addAction",
+    "Включена полная размотка стека (/EHa) для защищённых TRY_CALL-блоков и оптимизированы буферы ChunkAnimatorBridge против сбоев кучи",
+    "Добавлена SEH-защита рендер-модулей (NoRender, SkeletonEsp, ESP, ItemESP, AspectRatio, Reach) при смене измерений",
+    "Добавлена постоянная кнопка ChangeLog в нижней части главного меню (Apple Liquid Glass) с анимацией Slide In / Slide Out для текущей версии сборки"
   ],
-  "sha256": "0a2578a1ec6e71388e029532a593b02e1d2868299ff26bfe974f95ca212bca48"
+  "sha256": "e9f998637e3020ebdeddc88a86ef014701edaa559c40ffd2f1b9fc441a25df2b"
 }
