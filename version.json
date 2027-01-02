@@ -1,16 +1,15 @@
 {
-  "size": 38571520,
-  "version": "1.4.2-18",
+  "size": 38576640,
+  "version": "1.4.2-19",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-18",
+  "changelog_title": "Nerest 1.4.2-19",
   "changelog": [
-    "Исправлена ошибка инициализации D3DHook::present и добавлены проверки нулевых указателей устройства и контекста рендера при сбое инициализации",
-    "Исправлен вылет в BlockESP и StashESP: убран висячий указатель на Block*, добавлено ограничение вершин для ImGui и проверка координат",
-    "Исправлен расчёт выпуклой оболочки в MathUtils::getBoxPoints для корректной и безопасной отрисовки ESP-боксов",
-    "Переведены на русский язык все описания настроек модулей (933 описания) в Dropdown GUI и Social GUI",
-    "Обновлены скруглённые тени LiquidGlass/HUD, удалены лишние шейдерные эффекты и исправлено вращение головы в CustomModel на камере F5"
+    "Добавлен новый режим ротации Aura: NeverTime (ротация как в Hive & Friz с полным Move Fix без откидывания назад)",
+    "В Move Fix (NeverTime и Custom) добавлена полная синхронизация mAnalogMoveVector, mRawMoveVector, флагов направления (UP/DOWN/LEFT/RIGHT) и защита от OmniSprint",
+    "Улучшена Neuro Aura и .record (схема V3, без записи CPS): расширена нейросеть до 40 признаков (WASD-ввод, урон по себе, направление взгляда цели, край хитбокса, ускорение цели)",
+    "Исправлена фильтрация боевых кадров в NeuroAim и синхронизация таймера атаки (mNeuro.onSwing) в Aura при управлении кликами со стороны Aura"
   ],
-  "sha256": "94de293174d28d32eda21700b57f4b5c07b872ffab60620da50a34c0e03098ef"
+  "sha256": "748abc3d745854e152c16800ee48e69f49b8f382a60eae66f4b221c5a4b56da4"
 }
