@@ -1,15 +1,15 @@
 {
-  "size": 38576640,
-  "version": "1.4.2-19",
+  "size": 38491648,
+  "version": "1.4.2-20",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-19",
+  "changelog_title": "Nerest 1.4.2-20",
   "changelog": [
-    "Добавлен новый режим ротации Aura: NeverTime (ротация как в Hive & Friz с полным Move Fix без откидывания назад)",
-    "В Move Fix (NeverTime и Custom) добавлена полная синхронизация mAnalogMoveVector, mRawMoveVector, флагов направления (UP/DOWN/LEFT/RIGHT) и защита от OmniSprint",
-    "Улучшена Neuro Aura и .record (схема V3, без записи CPS): расширена нейросеть до 40 признаков (WASD-ввод, урон по себе, направление взгляда цели, край хитбокса, ускорение цели)",
-    "Исправлена фильтрация боевых кадров в NeuroAim и синхронизация таймера атаки (mNeuro.onSwing) в Aura при управлении кликами со стороны Aura"
+    "Удалён режим ротации Aura: NeverTime (в Custom сохранён обновлённый Move Fix)",
+    "Удалён стиль ClickGUI Dropdown (DropdownGui.h) — оставлен только обновлённый минималистичный Social GUI",
+    "Обновлён дизайн Social GUI: убраны лишние тёмные заливки и двойные рамки, переработаны карточки, переключатели и боковая панель",
+    "Эффект Apple LiquidGlass во всех GUI меню (LiquidGlass::panel) полностью унифицирован 1:1 с HUD (HudStyle::applePanel) и усилена рефракция/дисперсия с реакцией на курсор"
   ],
-  "sha256": "748abc3d745854e152c16800ee48e69f49b8f382a60eae66f4b221c5a4b56da4"
+  "sha256": "439906740c5ec372ddece4a31a8c3b00c2995d9f4686f55f7de07286b74ef642"
 }
