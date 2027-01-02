@@ -1,15 +1,13 @@
 {
   "size": 38491648,
-  "version": "1.4.2-20",
+  "version": "1.4.2-21",
   "download_url": "https://raw.githubusercontent.com/phantoma6767-oss/Nerest-Client-Private/main/Nerest.dll",
   "client_name": "Nerest.dll",
   "name": "Nerest Client",
-  "changelog_title": "Nerest 1.4.2-20",
+  "changelog_title": "Nerest 1.4.2-21",
   "changelog": [
-    "Удалён режим ротации Aura: NeverTime (в Custom сохранён обновлённый Move Fix)",
-    "Удалён стиль ClickGUI Dropdown (DropdownGui.h) — оставлен только обновлённый минималистичный Social GUI",
-    "Обновлён дизайн Social GUI: убраны лишние тёмные заливки и двойные рамки, переработаны карточки, переключатели и боковая панель",
-    "Эффект Apple LiquidGlass во всех GUI меню (LiquidGlass::panel) полностью унифицирован 1:1 с HUD (HudStyle::applePanel) и усилена рефракция/дисперсия с реакцией на курсор"
+    "Усилены и сделаны более чёткими контуры в Social GUI: левая панель, кнопки категорий, карточки модулей и карточки настроек модулей",
+    "Смягчён эффект Apple LiquidGlass (уменьшены рефракция, дисперсия и блики) с сохранением 1:1 единства между HUD и всеми GUI"
   ],
-  "sha256": "439906740c5ec372ddece4a31a8c3b00c2995d9f4686f55f7de07286b74ef642"
+  "sha256": "3f090d57eb8d9b3d053dab616fb170bd9bc8cdc5bfea86294fcd55ecb174ae4c"
 }
